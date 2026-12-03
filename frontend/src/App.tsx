@@ -54,7 +54,7 @@ export default function App() {
             <circle cx="42" cy="15" r="3.2" fill="#22d3ee" />
           </svg>
           <div>
-            <h1>Rospin NDVI Explorer</h1>
+            <h1>Rospin NDVI Explorer (luc)</h1>
             <p>Plant health in Romania, seen from space by Sentinel-2.</p>
           </div>
         </div>
